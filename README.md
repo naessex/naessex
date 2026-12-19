@@ -15,5 +15,5 @@ Every example in these repos uses synthetic data. None of it comes from an emplo
 ## Find me
 
 - Nathanielytics: [nathanielytics.com](https://nathanielytics.com)
-- LinkedIn: [linkedin.com/in/nathanielessex](https://www.linkedin.com/in/nathanielessex)
+- LinkedIn: [linkedin.com/in/nathaniel-a-essex](https://www.linkedin.com/in/nathaniel-a-essex)
 - AI Boss Builder: [buildertoboss.com](https://buildertoboss.com)
