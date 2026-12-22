@@ -8,14 +8,14 @@ I have spent more than a decade in analytics, finance and operations, in freight
 
 | Repo | What it shows |
 |---|---|
-| [PM Template Toolbox](https://github.com/naessex/pm-template-toolbox) | The templates I use to start, run and close a project, each with a filled example |
-| [Lessons Learned Library](https://github.com/naessex/lessons-learned-library) | What happened, what I learned and what I do now, from real projects, written as method |
-| [Project Playbook](https://github.com/naessex/project-playbook) | How I run a project from intake to retro, step by step |
+| [PM Template Toolbox](https://github.com/naessex/pm-template-toolbox) | Some templates I use in my projects |
+| [Lessons Learned Library](https://github.com/naessex/lessons-learned-library) | What happened, what I learned and what I do now, from real projects |
+| [Project Playbook](https://github.com/naessex/project-playbook) | How I run a project from soup to nuts |
 
-Every example in these repos uses synthetic data. None of it comes from an employer.
+Examples use synthetic data.
 
 ## Find me
 
-- LinkedIn: [linkedin.com/in/nathaniel-a-essex](https://www.linkedin.com/in/nathaniel-a-essex)
-- Substack: [nathanielytics.substack.com](https://nathanielytics.substack.com)
-- AI Boss Builder: [buildertoboss.com](https://buildertoboss.com)
+- [LinkedIn](https://www.linkedin.com/in/nathaniel-a-essex)
+- [Substack](https://nathanielytics.substack.com)
+- [Amazon](amazon.com/author/nathan-essex)
