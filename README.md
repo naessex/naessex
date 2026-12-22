@@ -1,4 +1,4 @@
-# Friendly neighborhood (digital) handyman.
+# Your friendly neighborhood (digital) handyman.
 
 I'm Nathan Essex, a product engineer and business intelligence analyst, which means I'm basically a digital plumber, janitor, and general handyman for all your business leaks. I have spent more than a decade in analytics, finance and operations, in freight, payments, banking, benefits and consumer products. Today I build AI agent teams and the project systems that keep them honest.
 
