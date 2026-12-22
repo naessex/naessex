@@ -1,12 +1,10 @@
 # Friendly neighborhood (digital) handyman.
 
-I'm Nathan Essex, a product engineer and business intelligence analyst, which means I'm basically a digital plumber, janitor, and general handyman for all your business leaks.
+I'm Nathan Essex, a product engineer and business intelligence analyst, which means I'm basically a digital plumber, janitor, and general handyman for all your business leaks. I have spent more than a decade in analytics, finance and operations, in freight, payments, banking, benefits and consumer products. Today I build AI agent teams and the project systems that keep them honest.
 
-I have spent more than a decade in analytics, finance and operations, in freight, payments, banking, benefits and consumer products. I hold an MBA in Sustainable Management and a Project Management Certificate from Columbia University. Today I build AI agent teams and the project systems that keep them honest.
+## Public works
 
-## Pinned work
-
-| Repo | What it shows |
+| Repo | What's inside |
 |---|---|
 | [PM Template Toolbox](https://github.com/naessex/pm-template-toolbox) | Some templates I use in my projects |
 | [Lessons Learned Library](https://github.com/naessex/lessons-learned-library) | What happened, what I learned and what I do now, from real projects |
@@ -18,4 +16,5 @@ Examples use synthetic data.
 
 - [LinkedIn](https://www.linkedin.com/in/nathaniel-a-essex)
 - [Substack](https://nathanielytics.substack.com)
+- [YouTube](https://www.youtube.com/@Nathanielytics)
 - [Amazon](amazon.com/author/nathan-essex)
