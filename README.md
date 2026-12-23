@@ -7,7 +7,7 @@ I'm Nathan Essex, a product engineer and business intelligence analyst, which me
 | Repo | What's inside |
 |---|---|
 | [PM Template Toolbox](https://github.com/naessex/pm-template-toolbox) | Some templates I use in my projects |
-| [Lessons Learned Library](https://github.com/naessex/lessons-learned-library) | What happened, what I learned and what I do now, from real projects |
+| [Lessons Learned Library](https://github.com/naessex/lessons-learned-library) | What happened, what I learned and what I do now |
 | [Project Playbook](https://github.com/naessex/project-playbook) | How I run a project from soup to nuts |
 
 Examples use synthetic data.
